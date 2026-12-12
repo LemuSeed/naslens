@@ -1,0 +1,59 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "naslens"
+version = "1.0.0"
+description = "Offline photo & video search for your NAS — find images by description, by face, or by the text printed on rack labels and asset tags."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "naslens contributors" }]
+keywords = [
+  "nas", "photo", "video", "search", "ocr", "face-recognition",
+  "clip", "siglip", "arcface", "offline", "privacy", "local-first",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: End Users/Desktop",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: Microsoft :: Windows",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Topic :: Multimedia :: Graphics",
+  "Topic :: Multimedia :: Video",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+  "pillow>=10",
+  "pillow-heif>=0.16",
+  "opencv-python>=4.8",
+  "numpy>=1.24",
+  "onnxruntime>=1.16",
+  "insightface>=0.7.3",
+  "transformers>=4.40",
+  "torch>=2.1",
+  "rapidocr-onnxruntime>=1.3",
+  "scikit-learn>=1.3",
+]
+
+[project.optional-dependencies]
+video = ["faster-whisper>=1.0"]
+faiss = ["faiss-cpu>=1.7"]
+dev = ["pytest>=7", "ruff>=0.4"]
+
+[project.scripts]
+naslens = "naslens.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/LemuSeed/naslens"
+Issues = "https://github.com/LemuSeed/naslens/issues"
+
+[tool.setuptools]
+packages = ["naslens"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"

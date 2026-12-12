@@ -1,0 +1,6 @@
+# Bundle layer for dsh-photo-search-host.
+- insert:
+    - id: photo-search-host
+      name: 'dsh-photo-search-host'
+      config:
+        enabled: true

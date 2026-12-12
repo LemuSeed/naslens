@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Index / models / caches — never commit these
+*.db
+*.db-wal
+*.db-shm
+thumbs/
+models/
+logs/
+*.log
+
+# Generated galleries
+out/
+*.html
+
+# Node (DSH adapter)
+node_modules/
+package-lock.json
+pnpm-lock.yaml
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# local config
+.env

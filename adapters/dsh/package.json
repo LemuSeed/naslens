@@ -1,0 +1,25 @@
+{
+  "name": "naslens-dsh",
+  "version": "0.1.0",
+  "private": true,
+  "description": "DSH host plugin: serve original photo/video files from the NAS through the local index, so search result pages can open and download the true originals instead of thumbnails",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=22",
+    "dsh": ">=0.2.1-rc.2 <0.3.0"
+  },
+  "dependencies": {}
+}
